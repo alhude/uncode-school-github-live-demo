@@ -4,8 +4,7 @@
   --ink: #203c32;
   --muted: #5f675e;
   --accent: #b54c2d;
-  --cta-green: #27804f;
-  --cta-green-hover: #1e643d;
+  --accent-hover: #943d24;
 }
 
 * { box-sizing: border-box; }
@@ -22,8 +21,8 @@ a { color: inherit; }
 h1 { margin: 0; font: 400 clamp(48px, 5.3vw, 78px)/1.07 Georgia, serif; letter-spacing: -3px; }
 h1 em { color: var(--accent); font-weight: 400; }
 .subtitle { max-width: 440px; margin: 28px 0 30px; font-size: 17px; line-height: 1.7; color: var(--muted); }
-.cta { display: inline-block; padding: 17px 30px; border: 1px solid var(--cta-green); border-radius: 4px; background: var(--cta-green); color: white; font: 600 16px Arial, sans-serif; cursor: pointer; transition: background 160ms ease; }
-.cta:hover { background: var(--cta-green-hover); }
+.cta { display: inline-block; padding: 17px 30px; border: 1px solid var(--accent); border-radius: 4px; background: var(--accent); color: white; font: 600 16px Arial, sans-serif; cursor: pointer; transition: background 160ms ease; }
+.cta:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 5px; }
 .confirmation { max-width: 420px; min-height: 44px; margin: 18px 0 0; font-size: 14px; line-height: 1.5; }
 .hero-image { margin: 0; }
